@@ -33,5 +33,5 @@ AWS is a trademark of Amazon.com, Inc. or its affiliates.
 
 ## Author
 
-© 2026 Faisal Jahlan. All rights reserved.
+© 2026 Faisal Bin Jahlan. All rights reserved.
 [GitHub](https://github.com/FaisalBinJahlan) · [LinkedIn](https://www.linkedin.com/in/faisal-jahlan)
