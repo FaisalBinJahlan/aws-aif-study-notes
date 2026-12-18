@@ -1,8 +1,8 @@
-# AWS Certified AI Practitioner (AIF-C01): Study Notes
+# AWS Certified AI Practitioner (AIF-C01): Study Guide
 
 **Open the site:** https://faisalbinjahlan.github.io/aws-aif-study-notes/
 
-Free, interactive study notes covering all five exam domains in one page.
+Free, interactive study guide covering all five exam domains in one page.
 
 ## What is inside
 
