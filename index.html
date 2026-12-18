@@ -18,7 +18,7 @@ function view(){const d=D[st.domain];
 if(st.page==='overview'){const list=all(),done=list.filter(s=>st.done.includes(s.id)).length,pct=Math.round(done/list.length*100);
 let next=null;for(const [k,d] of Object.entries(D)){const s=d.sections.find(s=>!st.done.includes(s.id));if(s){next=[k,s];break}}
 const stat=(v,l)=>`<div class="stat"><strong>${v}</strong><span>${l}</span></div>`;
-return `<h1>AWS Certified AI Practitioner: Study Guide</h1><p class="muted">AIF-C01 study guide · all five domains</p>
+return `<h1>AWS Certified AI Practitioner: Study Guide</h1><p class="muted">AIF-C01 · all five domains</p>
 <section class="hero"><div class="ring" style="--p:${pct}" role="img" aria-label="${pct}% of sections completed"><span>${pct}%</span></div><div><h2>${done===0?'Start studying':next?'Keep going':'All sections completed'}</h2><p class="muted">${done} of ${list.length} sections completed</p>${next?`<button class="primary" data-p="${next[1].id}" data-in="${next[0]}">${done?'Continue':'Start'}: ${next[1].id} ${next[1].title}</button>`:''}</div></section>
 <div class="grid">${stat(65,'Exam questions (50 scored)')}${stat(700,'Passing score (of 1,000)')}${stat(5,'Domains')}${stat(list.length,'Study sections')}</div>
 <h2>Domains</h2><div class="domains">${Object.entries(D).map(([k,d])=>{const n=d.sections.filter(s=>st.done.includes(s.id)).length;return `<button class="domain" data-d="${k}"><span class="eyebrow">Domain ${k} · ${d.weight}% of exam</span><b>${d.name}</b><progress max="${d.sections.length}" value="${n}"></progress><span class="status">${n}/${d.sections.length} sections${n===d.sections.length?' · done ✓':''}</span></button>`}).join('')}</div>`}
